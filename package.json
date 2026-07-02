@@ -1,0 +1,27 @@
+{
+  "name": "hoang-md5-analyzer",
+  "version": "1.0.0",
+  "description": "Hệ thống thuật toán tự học phân tích chuỗi dữ liệu MD5 - by hoàng",
+  "main": "lc.js",
+  "type": "module",
+  "scripts": {
+    "start": "node lc.js",
+    "dev": "node --watch lc.js"
+  },
+  "keywords": [
+    "fastify",
+    "md5",
+    "pattern-detection",
+    "self-learning"
+  ],
+  "author": "by hoàng @hoangvip247",
+  "license": "ISC",
+  "dependencies": {
+    "@fastify/cors": "^10.0.0",
+    "fastify": "^5.0.0",
+    "node-fetch": "^3.3.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
